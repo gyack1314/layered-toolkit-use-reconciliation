@@ -1,0 +1,20 @@
+{"received": 0, "kind": "inventory", "source": "dock", "data": {"layers": ["upper", "lower", "spare"], "actual": 0}}
+{"received": 0, "kind": "baseline_use", "source": "drill", "data": {"generation": 1, "at": 0, "count": 4}}
+{"received": 1, "kind": "request", "source": "A", "data": {"id": "loan-a", "needs": ["driver", "small"], "ends": 45}}
+{"received": 2, "kind": "request", "source": "B", "data": {"id": "loan-b", "needs": ["driver", "small"], "ends": 70}}
+{"received": 4, "kind": "scan", "source": "box", "data": {"layer": "upper", "candidates": ["drill", "bit-a", "clone"], "at": 4}}
+{"received": 5, "kind": "weight", "source": "dock", "data": {"layer": "upper", "grams": 540, "at": 5}}
+{"received": 7, "kind": "loan", "source": "dock", "data": {"id": "loan-a", "layer": "upper", "tools": ["drill", "bit-a"], "at": 7}}
+{"received": 8, "kind": "loan", "source": "dock", "data": {"id": "loan-b", "layer": "lower", "tools": ["clone", "bit-b"], "at": 8}}
+{"received": 30, "kind": "use", "source": "drill", "data": {"generation": 1, "seq": 12, "at": 26, "count": 8}}
+{"received": 44, "kind": "return", "source": "dock", "data": {"id": "loan-a", "layer": "upper", "at": 43}}
+{"received": 45, "kind": "scan", "source": "box", "data": {"layer": "upper", "candidates": ["drill"], "at": 44}}
+{"received": 46, "kind": "weight", "source": "dock", "data": {"layer": "upper", "grams": 450, "at": 45}}
+{"received": 49, "kind": "request", "source": "C", "data": {"id": "loan-c", "needs": ["driver", "small"], "ends": 95}}
+{"received": 51, "kind": "check", "source": "keeper", "data": {"layer": "upper", "present": ["drill"], "missing": ["bit-a"], "at": 47}}
+{"received": 53, "kind": "replace_logger", "source": "drill", "data": {"generation": 2, "at": 50}}
+{"received": 55, "kind": "loan", "source": "dock", "data": {"id": "loan-c", "layer": "upper", "tools": ["drill", "bit-c"], "at": 54}}
+{"received": 58, "kind": "use", "source": "drill", "data": {"generation": 1, "seq": 13, "at": 40, "count": 12}}
+{"received": 65, "kind": "use", "source": "drill", "data": {"generation": 2, "seq": 1, "at": 60, "count": 1}}
+{"received": 69, "kind": "fault", "source": "drill", "data": {"at": 61, "generation": 2, "kind": "stall"}}
+{"received": 76, "kind": "return", "source": "dock", "data": {"id": "loan-b", "layer": "lower", "at": 74}}

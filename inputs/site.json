@@ -1,0 +1,29 @@
+{
+  "layers": {
+    "upper": [
+      "drill",
+      "bit-a"
+    ],
+    "lower": [
+      "clone",
+      "bit-b"
+    ],
+    "spare": [
+      "bit-c"
+    ]
+  },
+  "grams": {
+    "drill": 450,
+    "clone": 450,
+    "bit-a": 90,
+    "bit-b": 90,
+    "bit-c": 90
+  },
+  "skills": {
+    "drill": "driver",
+    "clone": "driver",
+    "bit-a": "small",
+    "bit-b": "small",
+    "bit-c": "small"
+  }
+}
